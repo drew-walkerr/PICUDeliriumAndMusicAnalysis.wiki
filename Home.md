@@ -2,7 +2,7 @@ Welcome to the PICUDeliriumAndMusicAnalysis wiki!
 
 Let's break down some of this analysis' main functions.
 
-**1. Collecting Data: ** MusicListeningHistoryAndTrackAnalysis.R 
+**1. Collecting Data:** MusicListeningHistoryAndTrackAnalysis.R 
 * This R script is used to create large .csv files of all of the user's Last.fm history, combined with Spotify music analysis API data, produced by searching a user's Last.fm history song list. 
 
 **2. Analyzing the Data ** MusicSummaryDataAnalysis.R 
