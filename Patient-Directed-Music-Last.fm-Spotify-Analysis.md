@@ -1,4 +1,4 @@
-Welcome to the PICUDeliriumAndMusicAnalysis wiki!
+Welcome to the Patient Directed Music Last.fm Spotify Analysis wiki!
 
 Let's break down some of this analysis' main functions.
 
